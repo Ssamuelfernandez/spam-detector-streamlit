@@ -1,7 +1,7 @@
 # Detector de spam
 
 Clasificador de mensajes spam/ham con TF-IDF + LinearSVC y una app en Streamlit
-que muestra la probabilidad de spam y el término más sospechoso.
+que muestra la probabilidad de spam y las palabras más sospechosas.
 
 Autores: Miriam Díaz Plaza y Roberto Samuel Fernández Sepúlveda
 
