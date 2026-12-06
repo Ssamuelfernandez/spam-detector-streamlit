@@ -23,3 +23,7 @@ streamlit run app.py
 ```
 
 La app necesita `modelo/clasificador_spam_calibrado.pkl`, generado desde el cuaderno.
+
+## Referencias
+- [Sobre metodos de conversión de palabras para uso en machine learning](https://chatgpt.com/share/6b158581-c028-83eb-82ef-8564b4295c77)
+- [Comparativa machine learning y tecnicas de vectorización para la detección de spam](https://www.techrxiv.org/doi/full/10.36227/techrxiv.175760622.22984283/v1)
