@@ -1,0 +1,6 @@
+streamlit
+# Pon aquí la versión exacta de Colab (print(sklearn.__version__)), p. ej. scikit-learn==1.6.1
+scikit-learn
+joblib
+numpy
+plotly
